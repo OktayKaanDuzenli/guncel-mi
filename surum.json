@@ -1,10 +1,11 @@
 {
-  "version": "3.1.0",
-  "file": "GuncelMi-3.1.0.exe",
-  "sha256": "bab4cee81aa291f67da11c4690abd544ca02aa84f50af9a22656ba33e20c77d8",
-  "size": 20317696,
+  "version": "3.2.0",
+  "file": "GuncelMi-3.2.0.exe",
+  "sha256": "bb1be3dd39cc2d96b6692272c66f9293112390f8928c8c448e94f2b50325a2bb",
+  "size": 20435456,
   "notes": [
-    "Uygulama artık kendini tek tıkla güncelliyor.",
-    "Sayfa çok küçük açılmıyor."
+    "Güncel programa yanlışlıkla \"eski\" deme ihtimali azaldı.",
+    "Programlar sırayla güncellenebiliyor.",
+    "20'den fazla hata düzeldi."
   ]
 }
